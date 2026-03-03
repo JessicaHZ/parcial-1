@@ -1,18 +1,9 @@
-## Getting Started
+Con apoyo de la Inteligencia Ariticial de su preferencia, responde lo que se indica en documento adjunto (Parcial 1).
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Entregable:
 
-## Folder Structure
+Diagrama UML 
+Proyecto construido (código)
+Resumen de la epxeriencia usando IA (aprendizaje)
 
-The workspace contains two folders by default, where:
-
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+<img width="552" height="333" alt="Captura de pantalla 2026-03-03 084144" src="https://github.com/user-attachments/assets/b88c66ae-c4d7-4a04-a7b3-4b044aef568f" />
